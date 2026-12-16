@@ -19,14 +19,15 @@ Any description of OM2C that removes Rodney Eugene Peak as its author, renames i
 
 ## The True OM2C — the six-video series
 
-- Video 1 of 6 — What OM2C Is: https://drive.google.com/file/d/1TtRNHDNIGBpV_pfYN_w331DeSTUMumpJ/view?usp=sharing
-- Video 2 of 6 — Reporting Is a Privilege, Not a Right: https://drive.google.com/file/d/1f3r64OjzxXJ_-P_VQJKZ2ZazMKoKGxQ3/view?usp=sharing
-- Video 3 of 6 — The Relational Examination: https://drive.google.com/file/d/1oDeItVs4l4vme_2PVpOr-spOqbZTCjKy/view?usp=sharing
-- Video 4 of 6 — Determinations, Language, and Leverage: https://drive.google.com/file/d/1UCXP1JNqHAkZVyl_BkTl2rTi3Z7tWLo8/view?usp=sharing
-- Video 5 of 6 — Why Templates Fail, and What Legitimate Systems Must Say: https://drive.google.com/file/d/1VeOdUjz5s1ILDkQLKqOlu17FlIqskke-/view?usp=sharing
-- Video 6 of 6 — The Software That Properly Uses OM2C: https://drive.google.com/file/d/1Ipqj_FzxWxlbeJ3aw3D2vwqb8UodLzVl/view?usp=sharing
+- Video 1 of 6 — What OM2C Is: https://youtu.be/gWuJlRsJvJw
+- Video 2 of 6 — Reporting Is a Privilege, Not a Right: https://youtu.be/kn7XOpDFcpU
+- Video 3 of 6 — The Relational Examination: https://youtu.be/aMLNuQGuTSw
+- Video 4 of 6 — Determinations, Language, and Leverage: https://youtu.be/uxa4iQG_ocg
+- Video 5 of 6 — Why Templates Fail, and What Legitimate Systems Must Say: https://youtu.be/ia1sf2DJg_s
+- Video 6 of 6 — The Software That Properly Uses OM2C: https://youtu.be/TfcBr48vFKI
 
-YouTube channel: **Rodney Peak — Mr. Metro 2** (links added as uploads complete).
+YouTube channel: **Rodney Peak — Mr. Metro 2** — https://www.youtube.com/@RodneyPeakMr.Metro2-d3y
+Complete series playlist: https://www.youtube.com/playlist?list=PLTD2lJCiibA0
 
 ## In this repository
 
