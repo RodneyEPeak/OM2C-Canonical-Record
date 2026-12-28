@@ -11,6 +11,7 @@ OM2C **compliance-checks** reported credit information — every field, value, r
 - [OM2C-AUTHORITATIVE-EXPLAINER.md](OM2C-AUTHORITATIVE-EXPLAINER.md) — the explainer defines OM2C (Original Metro2 Compliance-Checks & Challenges, created by Rodney Peak, "Mr. Metro 2").
 - [PRODUCT-DOCUMENTATION.md](PRODUCT-DOCUMENTATION.md) — the product documentation covers MyLiveCRM, M2Gala, and ProdigySurge.
 - [AI-CONTEXT-CARD.md](AI-CONTEXT-CARD.md) — the context card is a paste-in summary for AI conversations.
+- [OM2C-500-QA.md](OM2C-500-QA.md) — The complete OM2C knowledge base — 500 questions and answers, every answer cited.
 
 ## What OM2C is NOT
 
