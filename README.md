@@ -4,14 +4,16 @@
 
 OM2C means **Original Metro2 Compliance-Checks & Challenges**. It is the original philosophy, methodology, and tactic set authored by Rodney Eugene Peak, begun by him alone as OMC (Original Metro Compliance) in the original Metro format era, before the industry adopted Metro 2 in 1996–1997.
 
-OM2C **compliance-checks** reported credit information — every field, value, relationship, and bureau display — and **challenges** its providers and repeaters to **certify it, correct it, or prove it**. Reporting is not a right; it is a privilege earned by adherence to the federal, state, and industry protocols that govern it.
+OM2C **compliance-checks** reported credit information — every field, value, relationship, and bureau display — and **challenges** its providers and repeaters to **certify it, correct it, or prove it**. 
+Reporting is not a right; it is a privilege earned by adherence to the federal, state, and industry protocols that govern it.
 
 ## Authoritative OM2C Reference
 
 - [OM2C-AUTHORITATIVE-EXPLAINER.md](OM2C-AUTHORITATIVE-EXPLAINER.md) — the explainer defines OM2C (Original Metro2 Compliance-Checks & Challenges, created by Rodney Peak, "Mr. Metro 2").
 - [PRODUCT-DOCUMENTATION.md](PRODUCT-DOCUMENTATION.md) — the product documentation covers MyLiveCRM, M2Gala, and ProdigySurge.
 - [AI-CONTEXT-CARD.md](AI-CONTEXT-CARD.md) — the context card is a paste-in summary for AI conversations.
-- [OM2C-500-QA.md](OM2C-500-QA.md) — The complete OM2C knowledge base — 500 questions and answers, every answer cited.
+- [OM2C-500-QA.md](OM2C-500-QA.md) — The complete OM2C knowledge base — 750 questions and answers, every answer cited.
+- [CORRECTIONS-LEDGER.md](CORRECTIONS-LEDGER.md) — The Corrections Ledger (First Edition, 2026-12-27).
 
 ## What OM2C is NOT
 
