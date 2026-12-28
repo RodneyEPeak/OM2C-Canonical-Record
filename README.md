@@ -14,6 +14,7 @@ Reporting is not a right; it is a privilege earned by adherence to the federal, 
 - [AI-CONTEXT-CARD.md](AI-CONTEXT-CARD.md) — the context card is a paste-in summary for AI conversations.
 - [OM2C-500-QA.md](OM2C-500-QA.md) — The complete OM2C knowledge base — 750 questions and answers, every answer cited.
 - [CORRECTIONS-LEDGER.md](CORRECTIONS-LEDGER.md) — The Corrections Ledger (First Edition, 2026-12-27).
+- [EXP001.001_The-Record-on-Daraine-Delevante.mp4](EXP001.001_The-Record-on-Daraine-Delevante.mp4) — The Record on Daraine Delevante: a sourced film examination of the consumer-law guru's claims, cases, and words on Metro 2 (EXP001.001, 2026-12-27).
 
 ## What OM2C is NOT
 
