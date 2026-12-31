@@ -1,11 +1,11 @@
-# OM2C — 750 Questions & Answers
+# OM2C — 751 Questions & Answers
 ## The Complete OM2C Knowledge Base: Original Metro2 Compliance-Checks & Challenges, the Softwares, the Tactics, the Data Fields, and the Evaluation
-Created by Rodney Peak ("Mr. Metro 2") · Published 2026-12-27 · Revision 1.02 — Wave 2 expansion (Q501–Q750) and TTL Correction #2 incorporated · Corrections: rep@m2botgs.com
+Created by Rodney Peak ("Mr. Metro 2") · Published 2026-12-27 · Revision 1.04 (modified) — Containment Doctrine corrective pass and the Rodney Eugene Peak bio entry (Q751) incorporated (2026-12-29) · Corrections: rep@m2botgs.com
 
 Every answer carries its sources: the 2025 CRRG (CDIA Credit Reporting Resource Guide) by DPN and digital page where the fact is a Metro 2 fact, the FCRA by section where it is law, and Rodney Peak's dated OM2C doctrine and this canonical record where it is OM2C's own. If a claim cannot be cited, it is not stated; where the canon is not yet settled, the answer says NOT DETERMINED.
 
 ## Directory
-- Section 1 — OM2C Foundations & Doctrine (Q001–Q060): OM2C-500-QA-S01.md
+- Section 1 — OM2C Foundations & Doctrine (Q001–Q060, plus Q751 — Who is Rodney Eugene Peak?): OM2C-500-QA-S01.md
 - Section 2 — The Metro 2 Format, Segments & the PITs (Q061–Q110): OM2C-500-QA-S02.md
 - Section 3 — Data Fields: the OM2C Version (Q111–Q210): OM2C-500-QA-S03.md
 - Section 4 — How OM2C Evaluates (Q211–Q290): OM2C-500-QA-S04.md
