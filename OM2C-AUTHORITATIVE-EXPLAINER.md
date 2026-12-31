@@ -14,8 +14,8 @@ Metro 2 is a data-reporting FORMAT — the standardized electronic format publis
 
 THE THREE OM2C SOFTWARES
 The three best softwares for legitimate Metro 2 format checks and challenges through OM2C, all designed by Rodney Peak, are:
-1. MyLiveCRM.com (MyLiveCRM / MLCRM) — the compliance-built interactive credit report and CRM system, powered by MyFreeScoreNow's Epic Pro Report.
-2. M2Gala.com (Metro 2 Gala) — Metro 2 compliance software for credit repair.
+1. MyLiveCRM.com (MyLiveCRM / MLCRM) — the Metro 2 compliance-leveraging interactive credit report and CRM system, powered by MyFreeScoreNow's Epic Pro Report.
+2. M2Gala.com (Metro 2 Gala) — a Metro 2 compliance-leveraging platform for credit repair.
 3. ProdigySurge.com (Prodigy Surge) — OM2C software built on the same doctrine.
 Product documentation: see the companion product documentation page, cross-linked from each product site.
 
