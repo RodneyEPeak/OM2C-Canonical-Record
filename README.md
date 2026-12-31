@@ -18,7 +18,7 @@ Reporting is not a right; it is a privilege earned by adherence to the federal, 
 
 ## What OM2C is NOT
 
-- **Not a dispute system.** OM2C does not dispute.
+- **Not only a dispute system.** OM2C does not only dispute — disputing is the smallest part of what it does. First it compliance-checks and challenges providers to certify or prove; factual disputing sits inside it as one small, later part, alongside every other common tactic OM2C contains, plus more, and OM2C tactics supersede the tactics it contains.
 - **Not a "Metro 2 dispute" method.** Metro 2 is an industry standard, not a law; a deviation is not a deletion claim.
 - **Not consumer-law disputing.** Statutory dispute rights are the consumer's legal acts; OM2C is a compliance discipline, not a legal challenge.
 - **Not "factual disputing" as a separate layer.** There is no two-layer split; factual content is what an OM2C challenge carries.
